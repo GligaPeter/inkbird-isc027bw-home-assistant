@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.4.3
+
+- Remove the duplicate brand logo so Home Assistant uses the existing icon.
+
 ## 1.4.2
 
 - Include the proven local fan read-back confirmation and retry behavior: keep a request pending until confirmed and stop after three unconfirmed writes.
